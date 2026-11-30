@@ -10,7 +10,7 @@ cd $script_full_path
 _setup_vs_code.py
 
 # download data model for GRAND 
-data/download_data_grand.py
+python data/download_data_grand.py
 #data/download_new_RFchain.py
 
 cd $call_path
