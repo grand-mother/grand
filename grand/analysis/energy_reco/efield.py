@@ -49,7 +49,7 @@ def recons_energy_from_Efield(S, sin_alpha, rho_swf, rho_ref=RHO_REF,
 
     S_expected_1EeV = 10**c * (rho_valid / rho_ref)**kappa * sin_valid**p   # S of a 1 EeV shower [µV/m · m]
     energy_EeV = (S_valid / S_expected_1EeV)**(1.0 / gamma)
-    energy = np.where(valid, energy_EeV * 1e18, np.nan)    # eV, as recons_energy_from_voltage
+    energy = np.where(valid, energy_EeV * 1e18, np.nan)    # eV
 
     if energy.ndim == 0:
         return float(energy)
